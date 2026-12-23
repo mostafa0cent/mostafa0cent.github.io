@@ -1,0 +1,16 @@
+.mobile-menu[hidden] { display: none !important; }
+.static-unavailable {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line, #d5dbe8);
+  border-radius: 12px;
+  background: var(--card, #fff);
+}
+form.is-unavailable input,
+form.is-unavailable select,
+form.is-unavailable textarea,
+form.is-unavailable button {
+  opacity: 0.72;
+  cursor: not-allowed;
+}
+.news-row[hidden] { display: none !important; }
