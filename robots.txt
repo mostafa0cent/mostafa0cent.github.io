@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mostafa0cent.github.io/sitemap.xml

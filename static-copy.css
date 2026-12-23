@@ -13,4 +13,6 @@ form.is-unavailable button {
   opacity: 0.72;
   cursor: not-allowed;
 }
-.news-row[hidden] { display: none !important; }
+.news-row[hidden],
+.rank-list[hidden],
+.archive-month[hidden] { display: none !important; }
